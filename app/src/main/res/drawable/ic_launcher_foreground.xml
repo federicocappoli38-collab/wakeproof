@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- sole che sorge -->
+    <path android:fillColor="#FFB547" android:pathData="M36,64a18,18 0,0 1,36 0z" />
+    <path android:strokeColor="#FFB547" android:strokeWidth="3.2" android:strokeLineCap="round"
+        android:pathData="M54,36V30M41,41L37,37M67,41L71,37M33,54H28M75,54H80" />
+    <!-- orizzonte -->
+    <path android:strokeColor="#5CE1E6" android:strokeWidth="3.2" android:strokeLineCap="round"
+        android:pathData="M28,66H80" />
+    <!-- simbolo di integrale -->
+    <path android:strokeColor="#EAF0FF" android:strokeWidth="3" android:strokeLineCap="round"
+        android:pathData="M58,72c-3,0 -3,2 -4,6l-2,8c-1,4 -1,6 -4,6" />
+</vector>
